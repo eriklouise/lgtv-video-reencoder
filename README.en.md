@@ -48,6 +48,4 @@ Dual license:
 - **GNU GPL v3** (`LICENSE` file): anyone may use, modify and redistribute the code free of charge, provided distributed derivative works remain under GPLv3 (copyleft).
 - **Commercial license**: any commercial use outside the terms of the GPLv3 (e.g. integration into a proprietary product or service) requires the author's prior written agreement.
 
-**Important limitation:** the GPLv3 itself allows commercial use and forbids adding restrictions. No open-source license (in the OSI sense) can prohibit commercial use. The statement above therefore relies on dual licensing: the GPLv3 still applies to anyone who complies with it, and written agreement is required to be exempt from it. To strictly forbid commercial use, a non-open-source license is needed (e.g. PolyForm Noncommercial). For legal validation, consult a lawyer.
-
 Contact for a commercial license: _to be completed_.

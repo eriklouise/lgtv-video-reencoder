@@ -47,6 +47,4 @@ Double licence :
 - **GNU GPL v3** (fichier `LICENSE`) : toute personne peut utiliser, modifier et redistribuer le code gratuitement, à condition que les œuvres dérivées distribuées restent sous GPLv3 (copyleft).
 - **Licence commerciale** : tout usage commercial en dehors des termes de la GPLv3 (par ex. intégration dans un produit ou service propriétaire) nécessite un accord écrit préalable de l'auteur.
 
-**Limite importante :** la GPLv3 elle-même autorise l'usage commercial et interdit d'y ajouter des restrictions. Aucune licence open source (au sens OSI) ne peut interdire l'usage commercial. La mention ci-dessus repose donc sur le double licenciement : la GPLv3 reste applicable à qui en respecte les conditions, et l'accord écrit est requis pour s'en affranchir. Si vous voulez interdire strictement l'usage commercial, il faut une licence non open source (par ex. PolyForm Noncommercial). Pour une validation juridique, consultez un juriste.
-
 Contact pour une licence commerciale : erik{dot}louise{at}progx(dot)org
