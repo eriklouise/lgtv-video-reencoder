@@ -1,0 +1,4 @@
+test_folder/
+out_folder/
+__pycache__/
+incompatibles.txt
